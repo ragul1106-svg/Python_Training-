@@ -1,0 +1,30 @@
+﻿*   a161b05 (HEAD -> main, origin/main, origin/HEAD) fix: resolve merge conflict in README.md from branch-readme-a and branch-readme-b
+|\  
+| * c0e9f0b (branch-readme-b) docs: update README on branch B
+* |   c8698cf Merge branch-readme-a into main
+|\ \  
+| |/  
+|/|   
+| * 549efc7 (branch-readme-a) docs: update README on branch A
+|/  
+* d0d9c3c docs: add initial README.md
+*   b385e05 Merge pull request #1 from feature/add-charts
+|\  
+| * f0ee3bf (origin/feature/add-charts, feature/add-charts) feat: add matplotlib chart script and employee dataset
+|/  
+* 20b7cdd chore: add .gitignore for python environment and logs
+*   fb820f4 fix: resolve merge conflict in README.md from branch-readme-a and branch-readme-b
+|\  
+| * 0a73297 docs: update README on branch B
+* |   66d8342 Merge branch-readme-a into main
+|\ \  
+| |/  
+|/|   
+| * d1162fe docs: update README on branch A
+|/  
+* 7118a22 docs: add initial README.md
+*   2ee4512 Merge pull request #1 from feature/add-charts
+|\  
+| * ed8e4b5 feat: add matplotlib chart script and employee dataset
+|/  
+* a01b869 chore: add .gitignore for python environment and logs
