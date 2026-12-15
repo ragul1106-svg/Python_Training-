@@ -1,0 +1,16 @@
+id,name,department,salary,city
+101,Aarav,Engineering,75000,Chennai
+102,Priya,Marketing,58000,Bangalore
+103,Karthik,Engineering,82000,Chennai
+104,Divya,HR,52000,Mumbai
+105,Rohan,Sales,61000,Delhi
+106,Sneha,Engineering,90000,Hyderabad
+107,Vikram,Marketing,64000,Chennai
+108,Ananya,HR,49000,Pune
+109,Arjun,Sales,68000,Bangalore
+110,Meera,Engineering,78000,Chennai
+111,Siddharth,Finance,71000,Mumbai
+112,Neha,Finance,69000,Delhi
+113,Rahul,Sales,55000,Chennai
+114,Kavya,Marketing,60000,Hyderabad
+115,Deepak,HR,54000,Bangalore

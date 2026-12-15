@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python: Debug Loop",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/project/debug_loop.py",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    }
+  ]
+}
